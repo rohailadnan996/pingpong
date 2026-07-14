@@ -1,0 +1,6 @@
+{
+  "name": "Ping Pong",
+  "description": "A classic retro-styled 2D Ping Pong game featuring responsive touch controls, dynamic AI, and scaling physics difficulty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
